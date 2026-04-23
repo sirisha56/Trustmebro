@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Books</title>
+    <meta
+      name="description"
+      content="Browse books, buy through a hosted checkout link, or order directly by email."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script type="module" src="assets/app.js"></script>
+  </head>
+  <body data-page="books">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Homepage">
+          <span class="brand__mark">MQ</span>
+          <span data-site-name>Meridian Quill</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          Menu
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="index.html">Home</a>
+          <a href="blog.html">Blog</a>
+          <a href="books.html" class="is-active">Books</a>
+          <a href="index.html#domain-sale">Domain</a>
+          <a href="" data-contact-link>Contact</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="page-intro panel reveal">
+          <p class="eyebrow">Books</p>
+          <h1>Turn your site into a compact digital bookshelf.</h1>
+          <p class="page-intro__copy">
+            This page is best paired with Stripe Payment Links or another
+            hosted checkout so you can keep the website static and secure.
+          </p>
+        </section>
+
+        <section class="panel reveal">
+          <div id="all-books" class="card-grid card-grid--books"></div>
+        </section>
+
+        <section class="panel reveal">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Selling workflow</p>
+              <h2>How the book sales flow works on this starter.</h2>
+            </div>
+          </div>
+          <div class="check-grid">
+            <article class="check-card">
+              <h3>Create a product</h3>
+              <p>
+                Set up each book in Stripe or another hosted checkout system and
+                copy the buy link.
+              </p>
+            </article>
+            <article class="check-card">
+              <h3>Paste the URL</h3>
+              <p>
+                Put the link into the book's `buyLink` field in
+                `public/assets/data.js`.
+              </p>
+            </article>
+            <article class="check-card">
+              <h3>Redeploy</h3>
+              <p>
+                Push the change to GitHub. Cloudflare Pages can deploy the
+                update automatically.
+              </p>
+            </article>
+            <article class="check-card">
+              <h3>Deliver the file</h3>
+              <p>
+                Let the payment platform handle digital delivery, receipts, and
+                taxes when possible.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <p class="eyebrow">Simple commerce</p>
+          <p class="footer__note">
+            Start with hosted checkout links, then upgrade only when you need
+            more.
+          </p>
+        </div>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="blog.html">Blog</a>
+          <a href="" data-contact-link data-contact-email></a>
+        </div>
+        <p class="footer__meta">
+          &copy; <span data-current-year></span> <span data-site-name></span>.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
