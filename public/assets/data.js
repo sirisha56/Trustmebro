@@ -1,10 +1,10 @@
 // Replace the placeholder values in this file before launch.
 
 export const siteConfig = {
-  siteName: "Meridian Quill",
-  domain: "https://yourdomain.com",
-  ownerName: "Your Name",
-  email: "hello@yourdomain.com",
+  siteName: "Trust Me Bro",
+  domain: "https://trustmebro.works",
+  ownerName: "TMB",
+  email: "hello@trustmebro.works",
   location: "Bengaluru, India",
   tagline: "Essays, books, and premium digital real estate.",
 };
@@ -14,7 +14,7 @@ export const domainListing = {
   price: "USD 18,000 or best offer",
   blurb:
     "If a buyer wants the name itself, this site can double as a clean public listing that points them to your inbox or marketplace listing.",
-  inquiryEmail: "hello@yourdomain.com",
+  inquiryEmail: "hello@trustmebro.works",
   marketplaceUrl: "",
 };
 
